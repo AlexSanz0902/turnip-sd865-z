@@ -35,7 +35,7 @@ Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS 
 ## Device Compatibility
 
 **Status Legend:**
-🟢🟢 Optimal | 🟢 Compatible | 🟡 Secondary support or needs more testing | 🟠 Lightly tested; Titles may exhibit rendering glitches | 🔴 Unsupported or broken
+🟢🟢 Optimal | 🟢 Compatible | 🟡 Secondary | 🟠 Secondary | 🔴 Unsupported
 
 | Status | Support Tier | GPU Architecture | Target SoCs / Examples | Verified Handhelds & Devices |
 | :---: | :--- | :--- | :--- | :--- |
@@ -48,7 +48,7 @@ Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS 
 
 | Status | Emulator |
 | :---: | :--- |
-| 🟢🟢 | **Eden / Eden Nightly**
+| 🟢🟢 | **Eden**
 | 🟢 | **Citron / Other Yuzu Forks, HakuX**
 | 🟠 | **DroidDeck, Vita3k, WatermelonDS, WinNative, ARMMSX2, ARMSX3, Cemu, Dolphin**
 | 🔴 | **Winlator, Gamehub, Other Windows Compatibility Layers**
