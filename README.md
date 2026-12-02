@@ -42,7 +42,7 @@ Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS 
 | 🟢🟢 | **Primary (Tested)** | **Adreno 650** & **Adreno 740** | Snapdragon 865, 865+, 870 & Snapdragon 8 gen 2 | Retroid Pocket 5, RP Mini, RP Flip 2, Ayn Thor, Ayn Odin 2, RP 6, RP Nova 
 | 🟡 | **Secondary** | **Adreno A6xx & Adreno A7xx (Gen 1/2)** | Snapdragon 845, 855, 860, 888, 7c+, Snapdragon 8 Gen 1/2, 7+ Gen 2
 | 🟠 | **Secondary** | **Adreno A7xx (Gen 3 / G3x)** | Snapdragon 8 Gen 3, 8s Gen 3, G3x Gen 2
-| 🔴 | **Unsupported** | **Adreno A8xx  / Others** | Snapdragon 8 Elite, SD 835, Mali, Xclipse
+| 🔴 | **Unsupported** | **Adreno A8xx  / Others** | Snapdragon 8 Elite, Mali, Xclipse
 
 ### Emulator Compatibility
 
