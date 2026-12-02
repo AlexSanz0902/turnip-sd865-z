@@ -5,7 +5,7 @@ Modified Mesa Turnip Vulkan driver optimizing emulation performance and stabilit
 
 ## Performance (v0.5.0)
 
-### Adreno 740: AYN Thor (Snapdragon 8 Gen 2), docked at 1.5x (1620p)
+### Adreno 740 (Snapdragon 8 Gen 2), docked at 1.5x (1620p)
 Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS counter.
 
 ![TurnipZ v0.5.0 FPS comparison, Adreno 740 (AYN Thor)](_TurnipZ_v0.5.0_4Games_FPS_Thor_Adreno740.png)
@@ -18,7 +18,7 @@ Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS 
 
 · Splatoon 2: 51.8 → 53.7 → 59.9 FPS (+15.6% vs v0.3.0)
 
-### Adreno 650: Retroid Pocket 5 (Snapdragon 865), docked at 1.25x (1350p)
+### Adreno 650 (Snapdragon 865), docked at 1.25x (1350p)
 Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS counter.
 
 ![TurnipZ v0.5.0 FPS comparison, Adreno 650 (Retroid Pocket 5)](_TurnipZ_v0.5.0_4Games_FPS_RP5_Adreno650.png)
