@@ -1,7 +1,6 @@
 # TurnipZ
 
-Modified Mesa Turnip Vulkan driver focused on boosting emulation performance and stability on Adreno GPUs: tuned for the Adreno 650 (Snapdragon 865) and, since v0.5.0, the Adreno 740 (Snapdragon 8 Gen 2); Other A6xx and A7xx GPUs should work but are untested.
-
+Modified Mesa Turnip Vulkan driver optimizing emulation performance and stability for Adreno 650 (Snapdragon 865) and, since v0.5.0, Adreno 740 (Snapdragon 8 Gen 2). Other A6xx/A7xx GPUs should still benefit, though they remain untested and may experience smaller gains or graphical bugs.
 
 
 ## Performance (v0.5.0)
@@ -37,8 +36,6 @@ Same scene in each game, v0.3.0 → v0.4.0 → v0.5.0, measured with Eden's FPS 
 
 **Status Legend:**
 🟢🟢 Optimal | 🟢 Compatible | 🟡 Secondary support or needs more testing | 🟠 Lightly tested; Titles may exhibit rendering glitches | 🔴 Unsupported or broken
-
-Primarily developed for the **Adreno A6xx** architecture, with secondary support for **A7xx**.
 
 | Status | Support Tier | GPU Architecture | Target SoCs / Examples | Verified Handhelds & Devices |
 | :---: | :--- | :--- | :--- | :--- |
