@@ -45,6 +45,16 @@ Set Eden to 0.5x and the game draws its 3D scene with only 25% of the pixels. ZS
 
 ![What is ZSR](_TurnipZ_v0.6.0_03-what-is-zsr.png)
 
+One detail from each of eight games on the AYN Thor: 0.5x without ZSR, 0.5x with ZSR and native 1x.
+
+![ZSR, one detail from each game (AYN Thor)](_TurnipZ_v0.6.0_15-zsr-one-detail-per-game.png)
+
+GPU work per frame at 1080p docked, v0.5.0 at native 1x, v0.6.0 at native 1x and v0.6.0 with ZSR at 0.5x. Lower is better. Compared with v0.6.0 at native 1x, ZSR needs 9.0% to 29.1% less GPU work on the Adreno 740, and 15.4% to 37.6% less on the Adreno 650.
+
+![GPU work per frame with ZSR, Adreno 740 (AYN Thor)](_TurnipZ_v0.6.0_13-adreno740-zsr-gpu-work.png)
+
+![GPU work per frame with ZSR, Adreno 650 (Retroid Pocket 5)](_TurnipZ_v0.6.0_14-adreno650-zsr-gpu-work.png)
+
 ZSR comes in a separate package, TurnipZ-0.6.0-ZSR.zip. Its source code is published with the release: [TurnipZ-0.6.0-ZSR-source.zip](https://github.com/AlexSanz0902/turnip-sd865-z/releases/download/v0.6.0/TurnipZ-0.6.0-ZSR-source.zip).
 
 
