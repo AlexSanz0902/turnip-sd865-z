@@ -6,7 +6,7 @@ Modified Mesa Turnip Vulkan driver optimizing emulation performance and stabilit
 ## Performance (v0.6.0)
 
 ### Adreno 740 (Snapdragon 8 Gen 2), docked at 2x (2160p)
-Same scene in each game, MrPurple T31v2 → StevenMXZ [Turnip v27.0.0-R4](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch) → TurnipZ v0.5.0 → TurnipZ v0.6.0, measured with Eden's FPS counter.
+Same scene in each game, MrPurple T31v2 → StevenMXZ Turnip v27.0.0-R4 → TurnipZ v0.5.0 → TurnipZ v0.6.0, measured with Eden's FPS counter.
 
 ![TurnipZ v0.6.0 FPS comparison, Adreno 740 (AYN Thor)](_TurnipZ_v0.6.0_01-adreno740-fps.png)
 
@@ -19,7 +19,7 @@ Same scene in each game, MrPurple T31v2 → StevenMXZ [Turnip v27.0.0-R4](https:
 · Resident Evil Revelations: 15.6 → 18.7 → 46.7 → 53.5 FPS (+15% vs v0.5.0)
 
 ### Adreno 650 (Snapdragon 865), docked at 1.5x (1620p)
-Same scene in each game, MrPurple T31v2 → StevenMXZ [Turnip v27.0.0-R4](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27.0.0-R4-patch) → TurnipZ v0.5.0 → TurnipZ v0.6.0, measured with Eden's FPS counter.
+Same scene in each game, MrPurple T31v2 → StevenMXZ Turnip v27.0.0-R4→ TurnipZ v0.5.0 → TurnipZ v0.6.0, measured with Eden's FPS counter.
 
 ![TurnipZ v0.6.0 FPS comparison, Adreno 650 (Retroid Pocket 5)](_TurnipZ_v0.6.0_02-adreno650-fps.png)
 
